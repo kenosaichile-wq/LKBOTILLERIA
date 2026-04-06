@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LK Comercial | Botillería Premium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error-container": "#93000a",
+                        "on-surface-variant": "#d1c5b4",
+                        "inverse-on-surface": "#313030",
+                        "surface-variant": "#353534",
+                        "on-primary": "#412d00",
+                        "secondary-fixed-dim": "#c6c6c6",
+                        "primary-fixed-dim": "#e9c176",
+                        "surface-dim": "#131313",
+                        "primary-fixed": "#ffdea5",
+                        "on-primary-container": "#4e3700",
+                        "surface": "#131313",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#353534",
+                        "outline": "#9a8f80",
+                        "tertiary": "#b0c6f9",
+                        "primary": "#e9c176",
+                        "on-secondary-fixed-variant": "#454747",
+                        "on-background": "#e5e2e1",
+                        "on-secondary-container": "#b5b5b5",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "on-tertiary-fixed": "#001a41",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-primary-fixed": "#261900",
+                        "surface-container-lowest": "#0e0e0e",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#775a19",
+                        "on-tertiary-fixed-variant": "#304671",
+                        "secondary-container": "#454747",
+                        "surface-container": "#201f1f",
+                        "background": "#131313",
+                        "inverse-surface": "#e5e2e1",
+                        "tertiary-fixed-dim": "#b0c6f9",
+                        "tertiary-container": "#8fa5d6",
+                        "on-surface": "#e5e2e1",
+                        "on-tertiary": "#173059",
+                        "secondary": "#c6c6c6",
+                        "surface-tint": "#e9c176",
+                        "tertiary-fixed": "#d8e2ff",
+                        "surface-container-high": "#2a2a2a",
+                        "primary-container": "#c5a059",
+                        "outline-variant": "#4e4639",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error": "#690005",
+                        "on-secondary": "#2f3131",
+                        "on-tertiary-container": "#233a65",
+                        "surface-bright": "#393939",
+                        "on-primary-fixed-variant": "#5d4201"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Manrope"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-nav {
+            background: rgba(19, 19, 19, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .gold-pour {
+            background: linear-gradient(135deg, #e9c176 0%, #c5a059 100%);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 z-50 flex justify-between items-center w-full px-8 py-6 max-w-none glass-nav font-['Space_Grotesk'] tracking-tight">
+<div class="text-2xl font-bold text-[#e5e2e1] uppercase tracking-widest flex items-center">
+<img alt="LK Logo" class="h-8 w-auto inline-block mr-3" src="https://lh3.googleusercontent.com/aida/ADBb0ugfHqLQ_tia0xj6Zv80-k_NQM5lRv-8j37RO8rGVfyeK1Okj1kc42SyIA7tVVxZRVQmvSQbtLa4kjcUZC_SdzhBdkCP3_EsXOTNMJz45Dyo8cYgCxl6P66gR_fLG3h2GSHNxLbcuvxoYecsAheeXNCsNHfQuFgs4xT1Z6CijGlS5y394DFxuMLKZpvs20_bBGNGlHzT8Os84sft3MnzKuS_3QObHWwOx5dqArYDAmIx7pFE3iiZOs3Je6ra41l0Ou4kdNaMip8"/>
+            LK COMERCIAL
+        </div>
+<div class="hidden md:flex gap-12 items-center">
+<a class="text-[#e9c176] border-b-2 border-[#e9c176] pb-1 font-medium transition-colors duration-300" href="#productos">Nuestros Productos</a>
+<a class="text-[#e5e2e1] hover:text-[#ffdea5] transition-colors duration-300 font-medium" href="#ubicacion">Ubicación</a>
+<a class="text-[#e5e2e1] hover:text-[#ffdea5] transition-colors duration-300 font-medium" href="#ubicacion">Contacto</a>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-primary text-3xl">menu</span>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex flex-col items-center justify-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Interior de LK Comercial" class="w-full h-full object-cover opacity-20 grayscale" src="https://lh3.googleusercontent.com/aida/ADBb0ugW1i78G0FKp_oe4giRNAsmOpZHZK0WETbgZO4eOG4xwstXPR8NkT5vMMO9J-Du_125f32UjRClQmv4tleV6bfFA4DD08j-UQrY7ISdvWt_TSYahGY5fTcBe0thUurBgjcOxuetqUIToJEF87DOzIbbiYAQGetZMZfE2evym9n2SkZ5bg4XQN-ZhYhwz0rBnkX2tpXvI5ma1qSg1cKC_lEGGYh2CrtF0xqpcXh8E5xhkZeYRsXBoshKONTM3qpmWSKcv_zNcQ"/>
+<div class="absolute inset-0 bg-gradient-to-b from-surface via-transparent to-surface"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-5xl pb-20">
+<div class="mb-12 flex justify-center">
+<div class="p-4 rounded-full">
+<img alt="LK Comercial Logo" class="h-48 md:h-64 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ADBb0ugfHqLQ_tia0xj6Zv80-k_NQM5lRv-8j37RO8rGVfyeK1Okj1kc42SyIA7tVVxZRVQmvSQbtLa4kjcUZC_SdzhBdkCP3_EsXOTNMJz45Dyo8cYgCxl6P66gR_fLG3h2GSHNxLbcuvxoYecsAheeXNCsNHfQuFgs4xT1Z6CijGlS5y394DFxuMLKZpvs20_bBGNGlHzT8Os84sft3MnzKuS_3QObHWwOx5dqArYDAmIx7pFE3iiZOs3Je6ra41l0Ou4kdNaMip8"/>
+</div>
+</div>
+<h1 class="font-headline text-5xl md:text-8xl font-bold tracking-tighter mb-6 text-on-surface leading-[0.9]">
+                TU BRINDIS <br/> <span class="text-primary italic">EMPIEZA AQUÍ</span>
+</h1>
+<p class="font-body text-lg md:text-2xl text-on-surface-variant max-w-2xl mx-auto mb-10 font-light tracking-wide">
+                Botillería experta en licores, destilados y acompañamientos seleccionados para el paladar más exigente.
+            </p>
+<div class="flex flex-col md:flex-row gap-6 justify-center">
+<a class="gold-pour text-on-primary font-headline font-bold py-5 px-16 rounded-md hover:scale-105 transition-transform duration-300 shadow-[0_0_30px_rgba(197,160,89,0.4)] flex items-center justify-center gap-3 uppercase tracking-widest text-lg" href="#productos">VER CATEGORÍAS
+                    <span class="material-symbols-outlined">arrow_forward</span></a>
+</div>
+</div>
+</header>
+<!-- Category Bento Grid -->
+<section class="py-32 px-6 md:px-12 bg-surface-container-low" id="productos">
+<div class="max-w-7xl mx-auto">
+<div class="mb-20">
+<span class="font-headline text-primary tracking-[0.3em] uppercase text-sm block mb-4">Botillería Premium</span>
+<h2 class="font-headline text-4xl md:text-6xl font-bold">CATEGORÍAS</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[900px]">
+<!-- Beers & Spirits Section -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-lg bg-surface-container">
+<img alt="Selección de Cervezas Premium Chile" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQo_kArdPaBkyb4sywA-wATTrNeIh1Gvdu3Zt1VNgK583Tc2_0H3ZHqyzIXQdNDG0nNYCoirWc6a6_9JExeT9d6Wuh2b-8IttjM1AQ9RQo3K5oRvvIXETF3aYQTh5B7WLy5s9tiRMS4Gyg0VEZmZFmCSezGTCpLvxRY88DWe5zK9CkIvAo_Zr2Nau9cZmpPFFjiSOdgcV2_9YCE7Wf0V_Y_t8ygaB-knGitKIrGExzdj8jXLyo-YQpjRhOdIPcykbReZuPvm0P"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10">
+<h3 class="font-headline text-3xl font-bold mb-2 uppercase">Cervezas &amp; Destilados</h3>
+<p class="text-on-secondary-container max-w-md">Patagonia, Heineken, Budweiser, Corona y las mejores etiquetas internacionales.</p>
+</div>
+<div class="absolute top-6 right-6 flex gap-2">
+<span class="bg-surface/80 backdrop-blur px-3 py-1 text-[10px] rounded border border-primary/30 uppercase tracking-tighter">Patagonia</span>
+<span class="bg-surface/80 backdrop-blur px-3 py-1 text-[10px] rounded border border-primary/30 uppercase tracking-tighter">Heineken</span>
+<span class="bg-surface/80 backdrop-blur px-3 py-1 text-[10px] rounded border border-primary/30 uppercase tracking-tighter">Corona</span>
+</div>
+</div>
+<!-- Soft Drinks -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-lg bg-surface-container-high">
+<img alt="Bebidas y Mixers" class="absolute inset-0 w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uizpI_4OtMMBdU-5D3hzST_g4QWWiqYfdKIVumgtxwXe1kVzD5TTE_BM8Sk4diTY3dVBl82YU3cxL9QfRCYhTb6DkWl_jK59vg8pvgyYCpelruChktx3K8HuGsj8IABG8nc5kFpZ5JFoQbAzull6uhVQg0BeG4Dsrd74WoMG5zV2M8Jh6SA9XlMHv_InYitbLF8Xi7wtGfrnHigtqyOLHzDiYMFD4BmVKqvEVrwcVj4BVOwRs58Qzfbcz3n7AASC3ovF4xEX5M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-high via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline text-2xl font-bold mb-2">BEBIDAS &amp; MIXERS</h3>
+<p class="text-on-secondary-container text-sm">Refrescos y acompañamientos premium para tus mezclas.</p>
+</div>
+</div>
+<!-- Tobacco & Accessories -->
+<div class="md:col-span-4 group relative overflow-hidden rounded-lg bg-surface-container-highest">
+<img alt="Tabaquería Seleccionada" class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uhFhEQiXJH6qqSHN7jXjkhhkZux5guNAGcA_x-0qtyfQM51BF3ishkJlJoPOzYvV6CLmzbJFC1anwF3ZOef0GuFnEy3zr5lX4aaifILpFhFSiu1geiS9p0XGY4D_c22EZ7_eqjcsL6jS5SXCWP024G5cy1g8uJ5RjiWDmEOvlCgxPJl2KnWlkKvcfEjKr6dHP4qcoKKBKQWVr9rH7C53ebxRg3IeVJMWC-nWkeTIppxvrDPZlY8VrDBgLmZx0iLFlHUbBDKhbY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-highest via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8">
+<h3 class="font-headline text-2xl font-bold mb-2 uppercase">Tabaquería</h3>
+<p class="text-on-secondary-container text-sm">Cigarrillos, accesorios y artículos exclusivos.</p>
+</div>
+</div>
+<!-- Snacks & Picoteo -->
+<div class="md:col-span-8 group relative overflow-hidden rounded-lg bg-surface-bright">
+<img alt="Snacks y Picoteo" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0uiiegI1_Am-0heIACEve3qI27krHsrunxomn9YCH15-lU5w4MM9GkXhKriEOWtLnHmorwUs_qXarhK33rwkvcIQut7Y4bYDTr4_x89y-HCKGHAwMWNkuV2vIMzePLyD0WhiMoAGhTjmQcMG-KfEnx27APXJRmwQUT7TZrqLFEK_gTxDhjhui6wQdSlyF-Rv8NI4FcuL6_l0aVNRKo_Km0esd3KyRbok8hgpe6vn7Xk1qAFOGWBjvLG8KGPaIErIG3ap7wWYI3s"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-10">
+<h3 class="font-headline text-3xl font-bold mb-2 uppercase">Snacks &amp; Picoteo</h3>
+<p class="text-on-secondary-container max-w-md">Papas Lays, Doritos, Maní y toda la variedad para tu previa perfecta.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Contact Section -->
+<section class="py-32 bg-surface" id="ubicacion">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div>
+<span class="font-headline text-primary tracking-[0.3em] uppercase text-sm block mb-4">Atención y Servicio</span>
+<h2 class="font-headline text-4xl md:text-6xl font-bold mb-8">NUESTRO ESPACIO</h2>
+<p class="font-body text-xl text-on-surface-variant mb-12 leading-relaxed">
+                        Visítanos en nuestra tienda física en San Ramón. Contamos con una atención personalizada y un stock siempre actualizado para que nunca falte nada en tu celebración.
+                    </p>
+<div class="space-y-8 mb-12">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">schedule</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg">HORARIOS DE ATENCIÓN</h4>
+<div class="grid grid-cols-2 gap-x-8 text-sm mt-2 text-on-secondary-container font-body leading-loose">
+<span>Domingo:</span> <span class="text-on-surface">12 – 10 p.m.</span>
+<span>Lunes:</span> <span class="text-error italic">Cerrado</span>
+<span>Martes:</span> <span class="text-on-surface">12 – 11 p.m.</span>
+<span>Miércoles:</span> <span class="text-on-surface">12 – 11 p.m.</span>
+<span>Jueves:</span> <span class="text-on-surface">12 p.m. – 12 a.m.</span>
+<span>Viernes:</span> <span class="text-on-surface">12 p.m. – 1 a.m.</span>
+<span>Sábado:</span> <span class="text-on-surface">12 p.m. – 2 a.m.</span>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-primary">location_on</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-lg">DIRECCIÓN</h4>
+<p class="text-on-secondary-container">Aníbal Zañartu 7912, San Ramón, Santiago</p>
+</div>
+</div>
+</div>
+<div class="mt-8">
+<a class="inline-flex items-center gap-2 border border-primary text-primary font-headline font-bold py-3 px-8 rounded-md hover:bg-primary hover:text-on-primary transition-all duration-300 uppercase tracking-widest text-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Aníbal+Zañartu+7912,+San+Ramón,+Región+Metropolitana,+Santiago" target="_blank">
+<span class="material-symbols-outlined">directions</span> 
+                            CÓMO LLEGAR
+                        </a>
+</div>
+</div>
+<div class="relative h-[550px] bg-surface-container-low rounded-lg overflow-hidden border border-outline-variant/20 shadow-2xl group">
+<img alt="Mapa de ubicación LK Comercial" class="w-full h-full object-cover transition-all duration-700" src="https://lh3.googleusercontent.com/aida/ADBb0ui-hem4gqnDNn7MVJPjQqhl2OXM6qc4OjWlExuJasd0EFLFKc3a2p0rlxB1S1stL1Rx8OYTjJ37No_K5vg0yD5ZKz11Cm99V3k8cWuFA0isY_mWte-X6BM7tKODXKlZZHoPXkavK2MVvL0tbulbeNAW9Ow5pc501c7bblEjQ7yugxR3Il5cEf3w8fueayyLe9enev7s0OCrXs7sRKz0zT-bOtQTMfNbHnnWPboJuBdKLP6V0w2gyr3pO0ZONZNTbzwuM5DPtqM"/>
+<div class="absolute inset-0 pointer-events-none border-[12px] border-surface/50"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] py-24 pb-40 border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-16 px-12 w-full max-w-7xl mx-auto font-['Manrope'] text-sm">
+<div>
+<div class="text-xl font-black text-[#e5e2e1] mb-6 tracking-widest uppercase flex items-center">
+<img alt="LK Logo" class="h-6 w-auto mr-3" src="https://lh3.googleusercontent.com/aida/ADBb0ugfHqLQ_tia0xj6Zv80-k_NQM5lRv-8j37RO8rGVfyeK1Okj1kc42SyIA7tVVxZRVQmvSQbtLa4kjcUZC_SdzhBdkCP3_EsXOTNMJz45Dyo8cYgCxl6P66gR_fLG3h2GSHNxLbcuvxoYecsAheeXNCsNHfQuFgs4xT1Z6CijGlS5y394DFxuMLKZpvs20_bBGNGlHzT8Os84sft3MnzKuS_3QObHWwOx5dqArYDAmIx7pFE3iiZOs3Je6ra41l0Ou4kdNaMip8"/>
+                    LK COMERCIAL
+                </div>
+<p class="text-[#b5b5b5] leading-relaxed max-w-xs font-light">
+                    Botillería de tradición y sofisticación en Santiago. Tu proveedor de confianza para los momentos que merecen ser celebrados.
+                </p>
+</div>
+<div class="flex flex-col gap-5">
+<h5 class="text-[#e9c176] font-bold uppercase tracking-widest text-xs mb-2">Explorar</h5>
+<a class="text-[#b5b5b5] hover:text-[#e9c176] transition-colors" href="#productos">Nuestra Selección</a>
+<a class="text-[#b5b5b5] hover:text-[#e9c176] transition-colors" href="#ubicacion">Tienda Física</a>
+</div>
+<div>
+<h5 class="text-[#e9c176] font-bold uppercase tracking-widest text-xs mb-6">Redes Sociales</h5>
+<a class="flex items-center gap-3 text-[#e5e2e1] hover:text-[#e9c176] transition-colors font-headline text-lg tracking-tight" href="https://www.instagram.com/lk.botilleria" target="_blank">
+<svg class="w-6 h-6 fill-current" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.791 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+</svg>
+    @lk.botilleria
+</a>
+</div>
+</div>
+<div class="mt-20 px-12 w-full max-w-7xl mx-auto border-t border-white/5 pt-10 flex flex-col md:flex-row justify-between items-center gap-6 text-[#666] text-[10px] uppercase tracking-[0.2em]">
+<p>© 2024 LK Comercial. Todos los derechos reservados.</p>
+<div class="flex gap-8">
+<span>Santiago de Chile</span>
+<span>San Ramón</span>
+</div>
+</div>
+</footer>
+</body></html>
